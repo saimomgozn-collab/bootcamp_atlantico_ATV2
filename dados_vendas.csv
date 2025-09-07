@@ -1,0 +1,8 @@
+ID_Produto,Produto,Categoria,Preco,Vendas
+101,Teclado,Perifericos,150.00,80
+102,Mouse,Perifericos,75.50,120
+103,Monitor,Video,999.90,50
+104,Webcam,Video,250.00,75
+105,Headset,Audio,350.75,60
+106,Cadeira Gamer,Mobiliario,1500.00,30
+107,Mousepad,Perifericos,50.00,200
